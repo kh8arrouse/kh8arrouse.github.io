@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小妹虎白_虎白内容平台_小妹虎白创作者社区</title>
+<meta name="description" content="小妹虎白是专注内容共创的中文平台，汇集小妹虎白创作者计划、虎白栏目、事件档案与社区活动，为读者与创作者提供真实可信的长期陪伴。">
+<meta name="keywords" content="小妹虎白,虎白内容平台,小妹虎白创作者社区">
+<meta name="author" content="小妹虎白">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="小妹虎白_虎白内容平台_小妹虎白创作者社区">
+<meta property="og:description" content="小妹虎白是专注内容共创的中文平台，汇集创作者计划、虎白栏目、事件档案与社区活动。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e4a5c;
+  --brand-2:#1d7a8c;
+  --brand-3:#7fd0c4;
+  --accent:#e8843c;
+  --accent-2:#f5b26b;
+  --ink:#152227;
+  --ink-2:#3d4f57;
+  --ink-3:#6b7d86;
+  --line:#dde6e9;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(14,74,92,.09);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;letter-spacing:.2px}
+p{margin:0 0 1em}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:.6rem;top:.6rem}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:8px}
+
+/* ---------- HEADER ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,249,.9);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;background:var(--card);font-size:.95rem;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e5f1f4;color:var(--brand)}
+.main-nav a[aria-current="true"]{color:var(--brand);font-weight:700;background:#e2eef2}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff !important;padding:.5rem 1rem !important;border-radius:11px;font-weight:600;
+  box-shadow:0 6px 16px rgba(29,122,140,.25);
+}
+.header-cta:hover{transform:translateY(-1px)}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0e4a5c 0%,#155e73 45%,#1d7a8c 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 30% 30%,rgba(127,208,196,.35),transparent 60%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:800;line-height:1.25}
+.hero h1 span{color:var(--brand-3)}
+.hero-sub{font-size:clamp(1rem,1.5vw,1.1rem);color:#d3e8ee;max-width:38em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
+.hero-badges li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.35rem .85rem;border-radius:999px;font-size:.86rem;color:#e8f5f7;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.5rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(232,132,60,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(232,132,60,.4)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(4,28,36,.45);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:#c6e2e9;padding:.6rem .9rem;background:rgba(4,28,36,.35)}
+
+/* ---------- STAT BAR ---------- */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);font-weight:800;line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-3)}
+
+/* ---------- SECTION SHELL ---------- */
+.section{padding:clamp(2.6rem,5.5vw,4.2rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:52em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;color:var(--brand-2);
+  background:#e3f0f3;padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;text-transform:uppercase;
+}
+.section h2{font-size:clamp(1.5rem,3vw,2.05rem);font-weight:800;color:var(--ink)}
+.section h2 em{font-style:normal;color:var(--brand-2)}
+.lead{color:var(--ink-2);font-size:1.02rem}
+
+/* ---------- CARDS / GRIDS ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--brand-3);box-shadow:0 18px 40px rgba(14,74,92,.14)}
+.card h3{font-size:1.12rem;color:var(--brand);margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+
+/* ---------- FEATURE IMAGE CARD ---------- */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+}
+.feature img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.feature-list li{
+  display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2);font-size:.96rem;
+}
+.feature-list li::before{content:"◆";color:var(--accent);font-size:.75rem;line-height:1.9}
+
+/* ---------- FILTER / SEARCH ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1;padding:.65rem .95rem;border:1px solid var(--line);border-radius:11px;background:var(--card);
+  font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(29,122,140,.14)}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:11px;padding:.65rem 1.1rem;font-weight:600;font-size:.92rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;transition:all .22s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem}
+.filter-note strong{color:var(--brand-2)}
+
+/* ---------- ARTICLE CARDS ---------- */
+.article-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+}
+.article:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(14,74,92,.15)}
+.article-media{position:relative;overflow:hidden}
+.article-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.article:hover .article-media img{transform:scale(1.05)}
+.article-media .chip{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(14,74,92,.88);color:#fff;
+  font-size:.75rem;padding:.22rem .65rem;border-radius:999px;font-weight:600;
+}
+.article-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.06rem;color:var(--ink);margin-bottom:.5rem}
+.article-body p{font-size:.92rem;color:var(--ink-2)}
+.article-meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.55rem}
+.article-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.9rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;color:var(--ink-3);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;transition:all .22s;background:#fff;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee2;border-color:var(--accent);color:#b85a1c;font-weight:700}
+.icon-btn.saved{background:#e3f0f3;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+
+/* ---------- TIMELINE ---------- */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),var(--line))}
+.tl-item{position:relative;padding-bottom:1.6rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.55rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px #dcecef;
+}
+.tl-item time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.tl-item h3{font-size:1.03rem;margin:.25rem 0 .3rem;color:var(--brand)}
+.tl-item p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.3rem;font-weight:700;font-size:1rem;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:800;font-size:1.05rem;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-item.open .faq-a{max-height:400px}
+.faq-a p{padding:0 1.3rem 1.15rem;margin:0;font-size:.95rem;color:var(--ink-2)}
+
+/* ---------- COMMENT ---------- */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem;margin-top:1rem}
+.comment-box h4{color:var(--brand);font-size:1rem;margin-bottom:.4rem}
+.comment-item{padding:.9rem 0;border-bottom:1px dashed var(--line);font-size:.93rem;color:var(--ink-2)}
+.comment-item:last-child{border-bottom:none}
+.comment-item b{color:var(--brand);font-size:.9rem}
+.comment-hint{font-size:.85rem;color:var(--ink-3)}
+
+/* ---------- CTA BAND ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#12414f,#1d7a8c);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta-band p{color:#cfe6ec;margin-bottom:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+
+/* ---------- FOOTER ---------- */
+.site-footer{background:#0d3541;color:#b9d4dc;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b9d4dc;font-size:.92rem;transition:color .2s}
+.site-footer a:hover{color:var(--brand-3)}
+.site-footer li{padding:.22rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8fb4bf;
+}
+
+/* ---------- FLOAT / TOAST / MODAL ---------- */
+.to-back{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(14,74,92,.35);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;
+}
+.to-back.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-back:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12414f;color:#fff;padding:.75rem 1.4rem;border-radius:12px;font-size:.92rem;
+  box-shadow:0 14px 34px rgba(4,28,36,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(11,38,46,.6);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:300;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(4,28,36,.4);transform:translateY(12px);transition:transform .25s;
+}
+.modal-backdrop.show .modal{transform:translateY(0)}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  position:absolute;top:.9rem;right:.9rem;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line);display:grid;place-items:center;font-size:1rem;background:#fff;
+}
+.modal-wrap{position:relative}
+.author-row{display:flex;gap:1rem;align-items:center;margin:1rem 0}
+.author-row .avatar{
+  width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.2rem;flex:0 0 auto;
+}
+.author-row b{display:block;color:var(--ink)}
+.author-row span{font-size:.86rem;color:var(--ink-3)}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1024px){
+  .grid-3,.article-list{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem;padding:.6rem 0 .9rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .grid-3,.grid-2,.article-list,.feature{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .hero{padding:2.2rem 0 2.4rem}
+  .cta-actions{flex-direction:row;flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"小妹虎白",
+      "alternateName":"小妹虎白创作者社区",
+      "description":"小妹虎白是专注内容共创与长期陪伴的中文平台，涵盖创作者计划、栏目、事件档案与社区活动。",
+      "url":"https://www.xiaomeihubai.example/"
+    },
+    {
+      "@type":"WebSite",
+      "name":"小妹虎白",
+      "url":"https://www.xiaomeihubai.example/",
+      "inLanguage":"zh-CN",
+      "description":"小妹虎白官方网站，提供小妹虎白内容平台介绍、创作者计划、虎白栏目与社区活动信息。",
+      "publisher":{"@type":"Organization","name":"小妹虎白"}
+    },
+    {
+      "@type":"Organization",
+      "name":"小妹虎白",
+      "url":"https://www.xiaomeihubai.example/",
+      "foundingDate":"2021-05-18",
+      "areaServed":"CN"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小妹虎白 首页">
+      <span class="logo-mark" aria-hidden="true">虎白</span>
+      <span>小妹虎白</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ 导航
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#about">关于虎白</a></li>
+        <li><a href="#programs">创作者计划</a></li>
+        <li><a href="#columns">虎白栏目</a></li>
+        <li><a href="#archive">事件档案</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="header-cta" href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>小妹虎白，把<span>认真做内容</span>的人聚在一起</h1>
+        <p class="hero-sub">小妹虎白是一个以真实记录与长期共创为核心的虎白内容平台。我们相信好的内容不是一次性的流量，而是一段可以被反复阅读的陪伴。自2021年起，小妹虎白持续邀请创作者、读者与同行者共同书写属于每个人的日常切片。</p>
+        <ul class="hero-badges">
+          <li>六年持续运营</li>
+          <li>创作者 1,860+ 位</li>
+          <li>原创内容 12,400+ 篇</li>
+          <li>社区活动 260+ 场</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看创作者计划</a>
+          <a class="btn btn-ghost" href="#columns">浏览虎白栏目</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="小妹虎白社区成员围坐桌面共同讨论内容选题的现场照片" loading="eager" width="1200" height="900">
+        <figcaption>小妹虎白线下共创工作坊 · 成员围桌打磨选题</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>1,860+</b><span>签约与特邀创作者</span></div>
+      <div class="stat"><b>12,400+</b><span>累积原创作品</span></div>
+      <div class="stat"><b>68 城</b><span>线下活动覆盖城市</span></div>
+      <div class="stat"><b>96.4%</b><span>创作者年度续约率</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About Hubai</span>
+        <h2>关于<em>小妹虎白</em>：一个慢慢长大的内容共同体</h2>
+        <p class="lead">小妹虎白从一间只有八个座位的编辑部开始。我们最初只想做一件很小的事——把身边真实发生的故事写下来，让作者署名，让读者回应。六年过去，这件事变成了一张覆盖全国六十八座城市的共创网络，而它仍然保持着最初的那种耐心：不追热点、不赶流量，把每一篇文章当作一次长谈。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01 / 真实</span>
+          <h3>内容先于形式</h3>
+          <p>小妹虎白坚持每篇作品必须来自作者亲历或深度探访。我们设有三人编辑小组逐篇复核事实、时间与人物描述，避免未经核实的转述出现在页面上。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 长线</span>
+          <h3>陪伴式共创</h3>
+          <p>创作者不是一次性投稿机器。小妹虎白为每位成员配备固定的责任编辑与季度选题会，让一个系列能跨年生长，而不是写完即弃。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 克制</span>
+          <h3>克制的呈现</h3>
+          <p>我们不用夸张标题，不做标题党式的改稿。小妹虎白希望你读到文章的十分钟里，注意力只落在文字本身，而不是弹窗与推荐位。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="programs" style="background:#eef5f7">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Creator Program</span>
+        <h2>小妹虎白<em>创作者计划</em>：三条成长路径</h2>
+        <p class="lead">无论你是刚写下第一篇长文的素人，还是已经拥有独立专栏的写作者，小妹虎白都为你保留了位置。以下三条路径可以相互转换，评审每季度开放一次。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1100&q=80" alt="小妹虎白创作者在书桌前整理稿件并标注修改意见的俯拍照片" loading="lazy" width="1100" height="750">
+        <div>
+          <h3 style="color:var(--brand);font-size:1.25rem">从记录者到共创者</h3>
+          <ul class="feature-list">
+            <li><strong>记录者：</strong>零门槛开放，每季度可提交两篇长文。小妹虎白提供编辑意见、版权保护与基础稿酬，适合刚开始尝试系统写作的朋友。</li>
+            <li><strong>共创者：</strong>通过作品评审后进入，拥有每月固定选题会、专栏位与读者来信通道，稿酬按阅读深度阶梯计算。</li>
+            <li><strong>驻场作者：</strong>以半年为单位，受邀参与小妹虎白线下工作坊与城市探访计划，作品进入年度选集并享有跨平台分发授权。</li>
+            <li><strong>导师席位：</strong>面向共创者以上的资深成员，承担选题辅导与新人改稿，每期由社区投票产生。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="columns">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Columns</span>
+        <h2><em>虎白栏目</em>：按主题找到你想读的那一篇</h2>
+        <p class="lead">下方内容可用关键词搜索，也可点击标签筛选。每一篇都来自小妹虎白的真实投稿或记者探访，标题即文章内容，不含夸大修辞。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索虎白栏目内容</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或主题，例如：城市、手艺、夜行" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按标签筛选">
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="城市" aria-pressed="false">城市</button>
+          <button class="tag" type="button" data-tag="手艺" aria-pressed="false">手艺</button>
+          <button class="tag" type="button" data-tag="夜行" aria-pressed="false">夜行</button>
+          <button class="tag" type="button" data-tag="田野" aria-pressed="false">田野</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 <strong>全部 6 篇</strong> 栏目文章。</p>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-tag="城市" data-title="凌晨四点的早市与它的常客们">
+          <div class="article-media">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80" alt="清晨城市早市中摊主整理蔬菜的场景，小妹虎白城市栏目配图" loading="lazy" width="800" height="500">
+            <span class="chip">城市</span>
+          </div>
+          <div class="article-body">
+            <p class="article-meta">小妹虎白编辑部 · 2026 年 11 月</p>
+            <h3>凌晨四点的早市与它的常客们</h3>
+            <p>我们用三个月时间跟拍了一条老街早市的四位摊主。文章记录了他们的进货路线、定价逻辑，以及为什么有人二十二年只卖同一道点心。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" data-count="128">♡ 128</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="手艺" data-title="修钟表的老陈和他的第九十七把螺丝刀">
+          <div class="article-media">
+            <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=80" alt="制表台前摆放的精密螺丝刀与齿轮零件，小妹虎白手艺栏目配图" loading="lazy" width="800" height="500">
+            <span class="chip">手艺</span>
+          </div>
+          <div class="article-body">
+            <p class="article-meta">特约作者 沈亦白 · 2026 年 10 月</p>
+            <h3>修钟表的老陈和他的第九十七把螺丝刀</h3>
+            <p>一位修表四十年的师傅，把每把用坏的螺丝刀都留了下来。小妹虎白在采访中问到一个问题：一件东西被修好，究竟改变了什么？</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" data-count="96">♡ 96</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="夜行" data-title="末班公交上的十三种职业">
+          <div class="article-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80" alt="夜晚城市街道上行驶的公交车车窗与路灯光影，小妹虎白夜行栏目配图" loading="lazy" width="800" height="500">
+            <span class="chip">夜行</span>
+          </div>
+          <div class="article-body">
+            <p class="article-meta">小妹虎白编辑部 · 2026 年 9 月</p>
+            <h3>末班公交上的十三种职业</h3>
+            <p>小妹虎白连续十七个夜晚搭乘同一条线路的末班车，与十三位夜归人聊了聊他们下班后的两小时。这是关于城市夜晚的一次安静侧写。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" data-count="205">♡ 205</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="田野" data-title="山村小学的绘本角是怎么建起来的">
+          <div class="article-media">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="山村小学教室内孩子们翻阅绘本的照片，小妹虎白田野栏目配图" loading="lazy" width="800" height="500">
+            <span class="chip">田野</span>
+          </div>
+          <div class="article-body">
+            <p class="article-meta">特约作者 林未 · 2026 年 8 月</p>
+            <h3>山村小学的绘本角是怎么建起来的</h3>
+            <p>从三百册旧书到一个可持续借阅的小型图书馆，小妹虎白记录了一所山村小学两年间如何用最笨的办法，让孩子重新走进阅览室。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" data-count="147">♡ 147</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="城市" data-title="城中村里的最后一间理发店">
+          <div class="article-media">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="老街理发店内的老式转椅与镜子，小妹虎白城市栏目配图" loading="lazy" width="800" height="500">
+            <span class="chip">城市</span>
+          </div>
+          <div class="article-body">
+            <p class="article-meta">共创者 何开枝 · 2026 年 7 月</p>
+            <h3>城中村里的最后一间理发店</h3>
+            <p>房租涨了三次，店主还是把招牌留了下来。小妹虎白访问了这家开了十九年的小店，也访问了那些只在周六才出现的老顾客。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" data-count="78">♡ 78</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="手艺" data-title="手工制琴师的木材仓库">
+          <div class="article-media">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=800&q=80" alt="制琴工作台与待加工的木材，小妹虎白手艺栏目配图" loading="lazy" width="800" height="500">
+            <span class="chip">手艺</span>
+          </div>
+          <div class="article-body">
+            <p class="article-meta">特约作者 沈亦白 · 2026 年 6 月</p>
+            <h3>手工制琴师的木材仓库</h3>
+            <p>一块木头要静置七年才能上琴颈，制琴师用近乎固执的等待，换来小妹虎白听过的、最清亮的一次泛音。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" data-count="112">♡ 112</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-box" id="commentBox">
+        <h4>读者来信（展开查看）</h4>
+        <button class="icon-btn" type="button" id="commentToggle" aria-expanded="false" aria-controls="commentList">展开 3 条读者留言</button>
+        <div id="commentList" hidden>
+          <div class="comment-item"><b>小满</b>：读小满的一篇就想起老家的早市，小妹虎白这种慢慢写的栏目真的少见。</div>
+          <div class="comment-item"><b>阿野</b>：收藏了夜行那篇，末班车上的人都像身边人。</div>
+          <div class="comment-item"><b>陈九</b>：希望小妹虎白多做手艺系列，修表和制琴都看得很过瘾。</div>
+        </div>
+        <p class="comment-hint">所有留言经编辑审核后展示，小妹虎白不展示任何与主旨无关的推广内容。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="archive" style="background:#eef5f7">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2><em>事件档案</em>：小妹虎白这些年做过的事</h2>
+        <p class="lead">从第一期线下共创到年度选集出版，小妹虎白的每一步都可被回溯。以下为公开存档，欢迎媒体与研究者按时间检索。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2026 年 11 月</time>
+          <h3>第六届虎白年度共创营在杭州举办</h3>
+          <p>来自 24 座城市的 180 位创作者参与了为期三天的选题会与改稿工坊，共有 62 个系列写作计划在现场立项。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 8 月</time>
+          <h3>《虎白年选 2026》正式出版</h3>
+          <p>收录 43 位创作者的 51 篇作品，涵盖城市、手艺、夜行、田野四个栏目，首印 1.2 万册。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 5 月</time>
+          <h3>覆盖城市扩展至 68 座</h3>
+          <p>小妹虎白在西南与西北新增 11 个线下活动点，由当地共创者自主组织月度读书与说明会。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 3 月</time>
+          <h3>创作者权益手册 2.0 发布</h3>
+          <p>明确稿酬结算周期、版权归属与撤稿流程，并将事实核查响应时间压缩至 5 个工作日内。</p>
+        </div>
+        <div class="tl-item">
+          <time>2025 年 12 月</time>
+          <h3>首届“小妹虎白读者评选”发布</h3>
+          <p>由 3.4 万名读者匿名投票产生 10 篇年度作品，全程公开票数明细。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于小妹虎白的<em>常见问题</em></h2>
+        <p class="lead">以下问题由社区成员在近三个月的来信中反复提到，答案也会随细则调整而更新。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿到小妹虎白需要什么资格？</button>
+          <div class="faq-a"><p>不需要任何资格。记录者路径对所有人开放，只需要提交一篇不少于两千字的原创长文。小妹虎白更看重内容是否来自真实经历，而不是作者的粉丝量或过往履历。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品版权归谁所有？</button>
+          <div class="faq-a"><p>作品著作权始终归作者本人所有。小妹虎白仅获得在自有平台展示与年度选集收录的授权，作者可随时申请撤稿，也可将作品另行发表，只需提前告知编辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小妹虎白的稿酬怎么计算？</button>
+          <div class="faq-a"><p>记录者按篇结算；共创者按月发布篇数与读者阅读深度阶梯结算；驻场作者另有季度创作津贴。所有款项在文章发布后次月的 15 日前完成支付，明细可在创作者后台查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下活动如何报名？</button>
+          <div class="faq-a"><p>共创者及以上成员可直接在社区页面报名。普通读者可关注每月开放日，通过公开招募名额参加。小妹虎白不为线下活动收取任何费用，也不接受任何形式的冠名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现文章事实有误怎么办？</button>
+          <div class="faq-a"><p>文章页底设有勘误入口，也可直接来信。小妹虎白承诺在五个工作日内完成核查，并在原文顶部标注更正说明与时间，原稿内容保留以便对照。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>成为小妹虎白的一员，从写下第一段开始</h2>
+          <p>创作者计划每季度评审一次，最近一轮将于 2027 年 1 月开放。你可以先把想法投递过来，责任编辑会在十个工作日内给出具体的选题建议，无论是否通过评审。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="openAuthor">查看主编信息</button>
+          <button class="btn btn-ghost" type="button" id="openSubmit">进入投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>小妹虎白</h3>
+        <p style="font-size:.92rem;line-height:1.8">小妹虎白是一个专注内容共创的中文平台，让认真写字的人被耐心读完。我们不做榜单，不做爆款指标，只关心一篇文章能不能被完整读到最后。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于虎白</a></li>
+          <li><a href="#programs">创作者计划</a></li>
+          <li><a href="#columns">虎白栏目</a></li>
+          <li><a href="#archive">事件档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目入口</h3>
+        <ul>
+          <li><a href="#columns">城市记录</a></li>
+          <li><a href="#columns">手艺观察</a></li>
+          <li><a href="#columns">夜行侧写</a></li>
+          <li><a href="#columns">田野行走</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入社区</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小妹虎白 · 虎白内容平台</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-back" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-wrap">
+    <div class="modal" id="modal">
+      <button class="modal-close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- 当前导航高亮 ---------- */
+  var sections = ['about','programs','columns','archive','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + en.target.id){
+              a.setAttribute('aria-current','true');
+            }else{
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var activeTag = '全部';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    articles.forEach(function(art){
+      var tag = art.getAttribute('data-tag');
+      var title = art.getAttribute('data-title') || '';
+      var text = art.textContent || '';
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var keyOk = (keyword === '') || title.indexOf(keyword) > -1 || text.indexOf(keyword) > -1;
+      var ok = tagOk && keyOk;
+      art.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var tagLabel = (activeTag === '全部') ? '全部类别' : '“' + activeTag + '”类别';
+    var keyLabel = keyword ? '，关键词“' + keyword + '”' : '';
+    filterNote.innerHTML = '当前显示 <strong>' + tagLabel + keyLabel + ' 共 ' + shown + ' 篇</strong> 栏目文章。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value.trim();
+    applyFilter();
+    if(keyword){
+      var visible = articles.filter(function(a){ return a.style.display !== 'none'; }).length;
+      if(visible === 0){
+        showToast('没有找到与“' + keyword + '”匹配的文章，试试其他关键词');
+      }else{
+        showToast('小妹虎白已为你筛选出 ' + visible + ' 篇相关内容');
+      }
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ keyword = ''; applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 / 分享 ---------- */
+  document.getElementById('articleList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+      showToast(liked ? '已为这篇文章点赞，感谢你的回应' : '已取消点赞');
+    }
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入小妹虎白收藏夹' : '已取消收藏');
+    }
+    if(btn.classList.contains('share-btn')){
+      var title = btn.closest('.article').getAttribute('data-title') || '小妹虎白栏目文章';
+      var link = location.href.split('#')[0] + '#columns';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText('《' + title + '》' + link).then(function(){
+          showToast('文章链接已复制，可直接分享给朋友');
+        }).catch(function(){
+          showToast('分享链接：' + link);
+        });
+      }else{
+        showToast('分享链接：' + link);
+      }
+    }
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.hasAttribute('hidden');
+    if(open){
+      commentList.removeAttribute('hidden');
+      commentToggle.textContent = '收起读者留言';
+      commentToggle.setAttribute('aria-expanded','true');
+    }else{
+      commentList.setAttribute('hidden','');
+      commentToggle.textContent = '展开 3 条读者留言';
+      commentToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalContent = document.getElementById('modalContent');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocused = null;
+
+  function openModal(html){
+    lastFocused = document.activeElement;
+    modalContent.innerHTML = html;
+    backdrop.classList.add('show');
+    modalClose.focus();
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+    document.body.style.overflow = '';
+    if(lastFocused) lastFocused.focus();
+  }
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">主编 · 叶栩</h3>' +
+      '<div class="author-row">' +
+        '<div class="avatar" aria-hidden="true">叶</div>' +
+        '<div><b>叶栩</b><span>小妹虎白创刊主编 · 负责选题终审与改稿辅导</span></div>' +
+      '</div>' +
+      '<p>叶栩自 2021 年起主持小妹虎白的选题与编辑工作，此前在纸媒从事深度报道十一年。她主导建立了“小题、长写、慢慢来”的编辑原则，并推动创作者权益手册两次修订。</p>' +
+      '<p>你可以在投稿时直接注明希望合作的责编，叶栩会在每月第一周集中回信，给出具体到段落层面的修改建议。</p>'
+    );
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">投稿入口</h3>' +
+      '<p>小妹虎白本季共开放 120 个记录者名额，评审在每月 20 日统一进行，结果通过邮件告知。</p>' +
+      '<p><strong>投稿要求：</strong>原创长文一篇，不少于 2000 字；题材可为城市、手艺、夜行、田野等；请附一段不超过 200 字的创作说明。</p>' +
+      '<p><strong>回信承诺：</strong>无论是否入选，编辑都会在十个工作日内回复，并给出可执行的选题优化建议。</p>' +
+      '<button class="btn btn-primary" type="button" id="copyMail" style="margin-top:.4rem">复制投稿邮箱</button>'
+    );
+    var copyBtn = document.getElementById('copyMail');
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var mail = 'submit@xiaomeihubai.example';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(mail).then(function(){ showToast('投稿邮箱已复制：' + mail); })
+            .catch(function(){ showToast('投稿邮箱：' + mail); });
+        }else{
+          showToast('投稿邮箱：' + mail);
+        }
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>
